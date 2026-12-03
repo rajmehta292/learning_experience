@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1414">
+  <meta name="description" content="A connected learning atlas for technology, school, science, humanities, exams, and professional skills.">
+  <title>Learning Experience Atlas</title><link rel="stylesheet" href="shared/course.css"><link rel="stylesheet" href="shared/atlas.css">
+</head>
+<body class="atlas-page">
+  <header class="atlas-top"><a class="brand" href="index.html"><span class="brand-mark">L</span><span>LEARNING <b>EXPERIENCE</b></span></a><nav class="atlas-nav"><a href="#paths">Learning paths</a><a href="#library">Topic atlas</a><a href="#method">How it teaches</a></nav><a class="atlas-studio-link" href="studio/index.html">✳ Learning studio</a></header>
+  <main>
+    <section class="atlas-hero">
+      <div class="eyebrow"><span class="live-dot"></span> YOUR LEARNING UNIVERSE</div>
+      <div class="hero-grid"><div><h1>A map from<br><em>curiosity to capability.</em></h1><p class="atlas-lede">Choose a goal, follow a guided path, practice one idea at a time, and see how the pieces connect. Explore computing, school subjects, science, humanities, exams, tools, and professional skills.</p><div class="hero-actions"><a class="atlas-primary" href="#paths">Choose a path <span>→</span></a><a class="atlas-secondary" href="#library">Browse the full subject map <span>↓</span></a></div></div>
+      <aside class="atlas-orbit"><span class="orbit-caption">THE LEARNING LOOP</span><div class="orbit-ring"><div class="orbit-core">YOU<br><b>GROW</b></div><span class="orbit-node n1">01<br><small>ORIENT</small></span><span class="orbit-node n2">02<br><small>LEARN</small></span><span class="orbit-node n3">03<br><small>PRACTICE</small></span><span class="orbit-node n4">04<br><small>APPLY</small></span><span class="orbit-node n5">05<br><small>TRANSFER</small></span></div><span class="orbit-foot">understand · do · reflect · return</span></aside></div>
+      <div class="atlas-stats" id="atlas-stats"></div>
+    </section>
+
+    <section class="atlas-section" id="paths"><div class="section-head"><div><div class="kicker">START WITH A REASON</div><h2>Pick your next quest.</h2><p>These cross-topic routes connect small lessons to a useful outcome. No prerequisites are hidden.</p></div><div class="section-mark">01 <span>/ 03</span></div></div><div class="pathway-grid" id="pathways"></div></section>
+
+    <section class="atlas-section catalog-section" id="library"><div class="section-head"><div><div class="kicker">THE SUBJECT ATLAS</div><h2>Find the topic you came for.</h2><p>Search by subject or skill. Open a ready course, or inspect the course brief for a topic being mapped.</p></div><div class="section-mark">02 <span>/ 03</span></div></div>
+      <div class="catalog-controls"><label class="catalog-search"><span>⌕</span><input id="catalog-search" type="search" placeholder="Search 200+ topics, tools, and courses" aria-label="Search learning topics" aria-controls="catalog-grid"></label><div class="catalog-filters" role="group" aria-label="Filter topics"><button type="button" class="filter-chip active" data-filter="all" aria-pressed="true" aria-controls="catalog-grid">All topics</button><button type="button" class="filter-chip" data-filter="ready" aria-pressed="false" aria-controls="catalog-grid">Ready to learn</button><button type="button" class="filter-chip" data-filter="mapped" aria-pressed="false" aria-controls="catalog-grid">Curriculum map</button><button type="button" class="catalog-reset" id="clear-catalog" aria-label="Clear search and topic filters">Clear all</button></div><div class="catalog-result-count" id="result-count" role="status" aria-live="polite" aria-atomic="true"></div></div>
+      <div class="catalog-grid" id="catalog-grid"></div>
+      <div class="atlas-note"><span>↳</span><p><strong>What “mapped” means:</strong> each mapped topic has its own folder, course brief, learning sequence, and recommended next step. The detailed interactive lessons are still to be authored, so those topics are labeled honestly.</p></div>
+    </section>
+
+    <section class="atlas-section method-section" id="method"><div class="section-head"><div><div class="kicker">DESIGNED FOR TRANSFER</div><h2>More than a list of pages.</h2><p>The atlas uses useful patterns from learning platforms and fills a gap with cross-topic connections, explicit limits, and project transfer.</p></div><div class="section-mark">03 <span>/ 03</span></div></div>
+      <div class="method-grid" id="method-grid"></div>
+      <div class="method-bottom"><div><strong>Reusable for the next technology</strong><p>The Studio, course schema, authoring guide, and future-chat prompt are inside this workspace.</p></div><a href="studio/index.html">Open Learning Experience Studio ↗</a><a href="research/LEARNING_PLATFORM_DESIGN.md">Read the design research ↗</a></div>
+    </section>
+  </main>
+  <footer class="atlas-footer"><span>LOCAL-FIRST · YOUR PACE · OPEN PATHS</span><span>Progress stays in this browser · <a href="README.md">Project notes</a></span></footer>
+  <script src="atlas-data.js"></script><script src="shared/progress-state.js"></script><script src="atlas-app.js"></script>
+</body></html>

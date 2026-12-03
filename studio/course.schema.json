@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dockyard.local/course.schema.json",
+  "title": "Dockyard Learning course data contract",
+  "description": "Field guide for the trusted local JavaScript course object consumed by shared/course-engine.js.",
+  "type": "object",
+  "required": ["id", "title", "modules"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "Unique local progress key for this course." },
+    "homeHref": { "type": "string", "description": "Relative destination for the atlas/home navigation; nested courses use ../../index.html." },
+    "title": { "type": "string" },
+    "shortTitle": { "type": "string" },
+    "kicker": { "type": "string" },
+    "level": { "type": "string" },
+    "estimate": { "type": "string" },
+    "tip": { "type": "string" },
+    "badge": { "type": "string" },
+    "badgeTitle": { "type": "string" },
+    "nextSteps": { "type": "string" },
+    "labs": { "type": "array", "description": "Optional scenario labs rendered by the shared runtime. Each lab names setup, tasks, verification, failure modes, rollback, and a no-run alternative.", "items": { "$ref": "#/$defs/lab" } },
+    "modules": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/module" } },
+    "glossary": { "type": "array", "items": { "type": "object", "required": ["term", "definition"], "properties": { "term": { "type": "string" }, "definition": { "type": "string" } }, "additionalProperties": false } },
+    "references": { "type": "array", "items": { "type": "object", "required": ["title", "url"], "properties": { "title": { "type": "string" }, "url": { "type": "string" }, "note": { "type": "string" } }, "additionalProperties": false } }
+  },
+  "$defs": {
+    "module": { "type": "object", "required": ["title", "lessons"], "properties": { "title": { "type": "string" }, "lessons": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/lesson" } } }, "additionalProperties": false },
+    "lesson": {
+      "type": "object",
+      "required": ["id", "title", "subtitle", "body"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "Unique across all lessons in one course." },
+        "title": { "type": "string" },
+        "subtitle": { "type": "string" },
+        "takeaway": { "type": "string" },
+        "duration": { "type": "string" },
+        "body": { "type": "string", "description": "Trusted locally authored HTML; do not inject untrusted external content." },
+        "code": { "type": "string" },
+        "codeLabel": { "type": "string" },
+        "quiz": { "$ref": "#/$defs/quiz" },
+        "mission": { "$ref": "#/$defs/mission" }
+      },
+      "additionalProperties": false
+    },
+    "quiz": { "type": "object", "required": ["question", "choices", "answer", "explanation"], "properties": { "question": { "type": "string" }, "choices": { "type": "array", "minItems": 2, "items": { "type": "string" } }, "answer": { "type": "integer", "minimum": 0 }, "explanation": { "type": "string" } }, "additionalProperties": false },
+    "mission": { "type": "object", "required": ["title", "text", "steps"], "properties": { "title": { "type": "string" }, "text": { "type": "string" }, "steps": { "type": "array", "items": { "type": "string" } } }, "additionalProperties": false },
+    "lab": { "type": "object", "required": ["id", "title", "scenario", "steps", "verify", "failureModes", "rollback", "offlineAlternative", "coverage"], "properties": { "id": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "title": { "type": "string" }, "scenario": { "type": "string" }, "steps": { "type": "array", "minItems": 1, "items": { "type": "string" } }, "verify": { "type": "string" }, "failureModes": { "type": "array", "items": { "type": "string" } }, "rollback": { "type": "string" }, "offlineAlternative": { "type": "string" }, "coverage": { "type": "array", "items": { "type": "string" } } }, "additionalProperties": false }
+  },
+  "additionalProperties": false
+}

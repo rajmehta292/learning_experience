@@ -1,0 +1,287 @@
+{
+  "title": "Learning Experience Atlas",
+  "version": 1,
+  "lastReviewed": "2026-11-11",
+  "description": "A broad, extensible map of school, university, technical, exam, and professional learning. Ready paths contain interactive lessons; mapped topics have a course brief and are not represented as finished courses.",
+  "learningLoop": [
+    "Orient: see where the topic fits and what you already know.",
+    "Learn: build a mental model, then follow a worked example.",
+    "Practice: solve small problems with useful feedback.",
+    "Apply: connect the skill to a project, case, lab, or exam task.",
+    "Transfer: diagnose a new situation, compare alternatives, and revisit later."
+  ],
+  "domains": [
+    {
+      "slug": "programming-languages", "title": "Programming Languages", "icon": "⌘",
+      "description": "Learn to express algorithms, work with data, structure programs, and choose a language for a task.",
+      "prerequisites": "None for beginner paths. Each language course will declare its own setup, math, and prior-code assumptions.",
+      "sequence": ["Computing and language basics", "Values, control flow, functions, and data", "Modules, errors, and testing", "Small programs and debugging", "Language-specific tools, tradeoffs, and next projects"],
+      "sources": [{"title":"Programming language tutorials · GeeksforGeeks","url":"https://www.geeksforgeeks.org/computer-science-fundamentals/programming-language-tutorials/"},{"title":"Programming Languages Courses · GeeksforGeeks","url":"https://www.geeksforgeeks.org/courses/category/programming-languages"}],
+      "topics": [
+        {"slug":"python","title":"Python","status":"ready","coursePath":"courses/python/index.html","description":"A first programming language, scripting tool, and data-science foundation."},
+        {"slug":"javascript","title":"JavaScript","status":"ready","coursePath":"courses/javascript/index.html","description":"The browser language and a widely used server-side language."},
+        {"slug":"java","title":"Java","status":"mapped"}, {"slug":"c","title":"C","status":"mapped"},
+        {"slug":"cpp","title":"C++","status":"mapped"}, {"slug":"csharp","title":"C#","status":"mapped"},
+        {"slug":"go","title":"Go","status":"mapped"}, {"slug":"rust","title":"Rust","status":"mapped"},
+        {"slug":"kotlin","title":"Kotlin","status":"mapped"}, {"slug":"swift","title":"Swift","status":"mapped"},
+        {"slug":"typescript","title":"TypeScript","status":"mapped"}, {"slug":"php","title":"PHP","status":"mapped"},
+        {"slug":"ruby","title":"Ruby","status":"mapped"}, {"slug":"r-language","title":"R","status":"mapped"},
+        {"slug":"bash","title":"Bash and shell scripting","status":"mapped"}, {"slug":"lua","title":"Lua","status":"mapped"},
+        {"slug":"language-design","title":"How programming languages work","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"data-structures-algorithms","title":"Data Structures & Algorithms","icon":"⌁",
+      "description":"Build problem-solving fluency from complexity and core data structures through algorithms, patterns, and interview practice.",
+      "prerequisites":"Basic programming: variables, branches, loops, functions, and arrays. The first missions refresh these ideas.",
+      "sequence":["Read and write simple programs", "Analyze time and space", "Choose a data representation", "Trace and implement algorithms", "Practice patterns and explain tradeoffs"],
+      "sources":[{"title":"DSA tutorial · GeeksforGeeks","url":"https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms/"},{"title":"DSA and Placements Courses · GeeksforGeeks","url":"https://www.geeksforgeeks.org/courses/category/dsa-placements"},{"title":"GfG 160 practice series","url":"https://www.geeksforgeeks.org/courses/gfg-160-series"},{"title":"Interview Corner","url":"https://www.geeksforgeeks.org/interview-prep/interview-corner/"}],
+      "topics":[
+        {"slug":"foundations","title":"DSA Foundations","status":"ready","coursePath":"courses/dsa/index.html","description":"A guided first pass through algorithmic thinking, common structures, and a repeatable problem-solving method."},
+        {"slug":"complexity-analysis","title":"Complexity analysis and Big O","status":"mapped"},
+        {"slug":"arrays","title":"Arrays and matrices","status":"mapped"}, {"slug":"strings","title":"Strings","status":"mapped"},
+        {"slug":"hashing","title":"Hash tables and hashing","status":"mapped"}, {"slug":"linked-lists","title":"Linked lists","status":"mapped"},
+        {"slug":"stacks-queues","title":"Stacks, queues, and deques","status":"mapped"}, {"slug":"trees","title":"Trees and binary search trees","status":"mapped"},
+        {"slug":"heaps","title":"Heaps and priority queues","status":"mapped"}, {"slug":"graphs","title":"Graphs and graph traversal","status":"mapped"},
+        {"slug":"searching-sorting","title":"Searching and sorting","status":"mapped"}, {"slug":"recursion-backtracking","title":"Recursion and backtracking","status":"mapped"},
+        {"slug":"greedy","title":"Greedy algorithms","status":"mapped"}, {"slug":"dynamic-programming","title":"Dynamic programming","status":"mapped"},
+        {"slug":"bit-manipulation","title":"Bit manipulation","status":"mapped"}, {"slug":"range-structures","title":"Tries, segment trees, and Fenwick trees","status":"mapped"},
+        {"slug":"disjoint-sets","title":"Union-find and disjoint sets","status":"mapped"}, {"slug":"problem-patterns","title":"Problem-solving patterns","status":"mapped"},
+        {"slug":"interview-practice","title":"Interview problem practice","status":"mapped"},
+        {"slug":"gfg-160","title":"GfG 160 structured practice challenge","status":"mapped","description":"A practice route inspired by the linked 160-problem series; use the official program for current challenge rules."},
+        {"slug":"puzzles","title":"Puzzles and reasoning problems","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"web-technology","title":"Web Technology & Development","icon":"◉",
+      "description":"Follow a web request across browsers, markup, styling, JavaScript, servers, APIs, data, and deployment.",
+      "prerequisites":"No prior web experience for Web Foundations. Later tracks may expect programming and networking basics.",
+      "sequence":["How the internet and browser communicate", "Semantic HTML and accessible content", "CSS layout and responsive design", "JavaScript and browser APIs", "HTTP, servers, data, security, and deployment"],
+      "sources":[{"title":"Web Technology · GeeksforGeeks","url":"https://www.geeksforgeeks.org/web-tech/web-technology/"},{"title":"Web Development Courses · GeeksforGeeks","url":"https://www.geeksforgeeks.org/courses/category/development-testing"}],
+      "topics":[
+        {"slug":"foundations","title":"Web Foundations","status":"ready","coursePath":"courses/web-foundations/index.html","description":"An accessible, end-to-end first map from URL and browser to HTML, CSS, JavaScript, HTTP, and deployment."},
+        {"slug":"internet-http","title":"Internet, DNS, and HTTP","status":"mapped"}, {"slug":"html","title":"HTML and semantic structure","status":"mapped"},
+        {"slug":"css","title":"CSS and visual styling","status":"mapped"}, {"slug":"javascript-browser","title":"JavaScript in the browser","status":"ready","coursePath":"courses/javascript/index.html"},
+        {"slug":"dom-events","title":"DOM, events, and browser APIs","status":"mapped"}, {"slug":"responsive-design","title":"Responsive interface design","status":"mapped"},
+        {"slug":"web-accessibility","title":"Web accessibility","status":"mapped"}, {"slug":"frontend-frameworks","title":"Frontend frameworks","status":"mapped"},
+        {"slug":"backend","title":"Backend development","status":"mapped"}, {"slug":"apis","title":"APIs and web services","status":"mapped"},
+        {"slug":"authentication","title":"Authentication and authorization","status":"mapped"}, {"slug":"web-databases","title":"Web data and persistence","status":"mapped"},
+        {"slug":"web-security","title":"Web security","status":"mapped"}, {"slug":"web-testing","title":"Web testing","status":"mapped"},
+        {"slug":"web-performance","title":"Web performance","status":"mapped"}, {"slug":"web-deployment","title":"Web deployment and operations","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"ai-ml-data-science","title":"AI, Machine Learning & Data Science","icon":"✳",
+      "description":"Connect data collection, statistics, modeling, evaluation, responsible use, and deployment into one learning path.",
+      "prerequisites":"Comfort with basic arithmetic helps. Python and algebra/statistics are introduced or linked before deeper models.",
+      "sequence":["Ask a measurable question", "Collect, inspect, clean, and describe data", "Choose a model and baseline", "Evaluate honestly and check for leakage and bias", "Communicate, deploy, and monitor within limits"],
+      "sources":[{"title":"AI, ML & Data Science tutorials · GeeksforGeeks","url":"https://www.geeksforgeeks.org/machine-learning/ai-ml-and-data-science-tutorial-learn-ai-ml-and-data-science/"},{"title":"ML and Data Science Courses · GeeksforGeeks","url":"https://www.geeksforgeeks.org/courses/category/machine-learning-data-science"},{"title":"Data Science Courses · GeeksforGeeks","url":"https://www.geeksforgeeks.org/courses/category/machine-learning-data-science"}],
+      "topics":[
+        {"slug":"foundations","title":"Data Science & ML Foundations","status":"ready","coursePath":"courses/data-science-ml/index.html","description":"An end-to-end orientation to data workflows, statistical thinking, model evaluation, responsible AI, and deployment."},
+        {"slug":"python-data","title":"Python for data work","status":"mapped"}, {"slug":"sql-analytics","title":"SQL for analytics","status":"ready","coursePath":"courses/sql-databases/index.html"},
+        {"slug":"data-wrangling","title":"Data cleaning and wrangling","status":"mapped"}, {"slug":"probability-statistics","title":"Probability and statistics for data","status":"mapped"},
+        {"slug":"data-visualization","title":"Data visualization and communication","status":"mapped"}, {"slug":"experimental-design","title":"Experiments and causal reasoning","status":"mapped"},
+        {"slug":"supervised-learning","title":"Supervised learning","status":"mapped"}, {"slug":"unsupervised-learning","title":"Unsupervised learning","status":"mapped"},
+        {"slug":"model-evaluation","title":"Model evaluation and validation","status":"mapped"}, {"slug":"feature-engineering","title":"Features and data pipelines","status":"mapped"},
+        {"slug":"neural-networks","title":"Neural networks and deep learning","status":"mapped"}, {"slug":"nlp","title":"Natural language processing","status":"mapped"},
+        {"slug":"computer-vision","title":"Computer vision","status":"mapped"}, {"slug":"generative-ai","title":"Generative AI and large language models","status":"mapped"},
+        {"slug":"responsible-ai","title":"Responsible AI and model risk","status":"mapped"}, {"slug":"mlops","title":"MLOps and model monitoring","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"devops-cloud","title":"DevOps, Cloud & Reliability","icon":"⌂",
+      "description":"Learn the operating system, delivery pipeline, infrastructure, observability, reliability, and security behind deployed services.",
+      "prerequisites":"Basic command-line comfort is useful. Linux & DevOps Foundations starts with the shell and process model.",
+      "sequence":["Linux, shell, processes, and permissions", "Source control and repeatable builds", "CI/CD, containers, and configuration", "Cloud infrastructure and orchestration", "Observability, reliability, and security"],
+      "sources":[{"title":"DevOps tutorial · GeeksforGeeks","url":"https://www.geeksforgeeks.org/devops/devops-tutorial/"},{"title":"DevOps and Cloud Courses · GeeksforGeeks","url":"https://www.geeksforgeeks.org/courses/category/cloud-devops"}],
+      "topics":[
+        {"slug":"foundations","title":"Linux & DevOps Foundations","status":"ready","coursePath":"courses/linux-devops/index.html","description":"A practical path from shell and Linux processes through delivery, infrastructure, containers, monitoring, and reliability."},
+        {"slug":"linux","title":"Linux fundamentals","status":"mapped"}, {"slug":"shell","title":"Command line and shell","status":"mapped"},
+        {"slug":"git","title":"Git and version control","status":"ready","coursePath":"git/index.html"}, {"slug":"docker","title":"Docker and containers","status":"ready","coursePath":"docker/index.html"},
+        {"slug":"compose","title":"Compose and local environments","status":"mapped"}, {"slug":"ci-cd","title":"Continuous integration and delivery","status":"mapped"},
+        {"slug":"infrastructure-as-code","title":"Infrastructure as code","status":"mapped"}, {"slug":"terraform","title":"Terraform","status":"mapped"},
+        {"slug":"cloud-fundamentals","title":"Cloud foundations","status":"mapped"}, {"slug":"aws","title":"Amazon Web Services","status":"mapped"},
+        {"slug":"azure","title":"Microsoft Azure","status":"mapped"}, {"slug":"google-cloud","title":"Google Cloud","status":"mapped"},
+        {"slug":"kubernetes","title":"Kubernetes","status":"mapped"}, {"slug":"observability","title":"Logging, metrics, and tracing","status":"mapped"},
+        {"slug":"site-reliability","title":"Site reliability engineering","status":"mapped"}, {"slug":"cloud-security","title":"Cloud and supply-chain security","status":"mapped"},
+        {"slug":"serverless","title":"Serverless and managed platforms","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"computer-science-core","title":"Computer Science Core Subjects","icon":"▦",
+      "description":"The concepts beneath software: computation, hardware, operating systems, networks, data, languages, and system design.",
+      "prerequisites":"Paths vary. Foundational programming and discrete mathematics support most advanced subjects.",
+      "sequence":["Discrete reasoning and representation", "Machine and operating-system model", "Algorithms, data, and networks", "Language implementation and distributed systems", "Design, security, and professional judgment"],
+      "sources":[{"title":"CS core subjects · GeeksforGeeks","url":"https://www.geeksforgeeks.org/gate/gate-exam-tutorial/"}],
+      "topics":[
+        {"slug":"computer-architecture","title":"Computer organization and architecture","status":"mapped"}, {"slug":"operating-systems","title":"Operating systems","status":"mapped"},
+        {"slug":"computer-networks","title":"Computer networks","status":"mapped"}, {"slug":"database-systems","title":"Database systems","status":"ready","coursePath":"courses/sql-databases/index.html"},
+        {"slug":"software-engineering","title":"Software engineering","status":"mapped"}, {"slug":"theory-computation","title":"Theory of computation","status":"mapped"},
+        {"slug":"compiler-design","title":"Compiler design","status":"mapped"}, {"slug":"distributed-systems","title":"Distributed systems","status":"mapped"},
+        {"slug":"cybersecurity","title":"Computer security","status":"mapped"}, {"slug":"discrete-mathematics","title":"Discrete mathematics","status":"mapped"},
+        {"slug":"programming-paradigms","title":"Programming paradigms and OOP","status":"mapped"}, {"slug":"system-design","title":"System design","status":"mapped"},
+        {"slug":"parallel-computing","title":"Parallel and concurrent computing","status":"mapped"}, {"slug":"human-computer-interaction","title":"Human-computer interaction","status":"mapped"},
+        {"slug":"computing-ethics","title":"Computing ethics and professional practice","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"gate-cs-it","title":"GATE: Computer Science & IT","icon":"▤",
+      "description":"A syllabus-oriented preparation map for GATE CS/IT. Exact exam structure and dates must be checked against the current official notification.",
+      "prerequisites":"A long-range exam goal and time budget. The official yearly syllabus is the authority; this map is a study organizer.",
+      "sequence":["Confirm the current official syllabus and exam format", "Take a baseline and map prerequisite gaps", "Study one subject with recall and worked problems", "Practice mixed and timed questions", "Review errors, mock-test evidence, and recovery time"],
+      "sources":[{"title":"GATE exam tutorial · GeeksforGeeks","url":"https://www.geeksforgeeks.org/gate/gate-exam-tutorial/"},{"title":"GATE Courses · GeeksforGeeks","url":"https://www.geeksforgeeks.org/courses/category/gate"},{"title":"Official GATE 2027 portal · IIT Madras","url":"https://gate2027.iitm.ac.in/"}],
+      "topics":[
+        {"slug":"gate-study-system","title":"GATE CS/IT study system","status":"mapped"}, {"slug":"engineering-mathematics","title":"Engineering mathematics","status":"mapped"},
+        {"slug":"digital-logic","title":"Digital logic","status":"mapped"}, {"slug":"computer-organization","title":"Computer organization and architecture","status":"mapped"},
+        {"slug":"programming-data-structures","title":"Programming and data structures","status":"mapped"}, {"slug":"gate-algorithms","title":"Algorithms","status":"mapped"},
+        {"slug":"gate-theory-computation","title":"Theory of computation","status":"mapped"}, {"slug":"gate-compilers","title":"Compiler design","status":"mapped"},
+        {"slug":"gate-operating-systems","title":"Operating systems","status":"mapped"}, {"slug":"gate-databases","title":"Database management systems","status":"mapped"},
+        {"slug":"gate-networks","title":"Computer networks","status":"mapped"}, {"slug":"general-aptitude","title":"General aptitude and exam strategy","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"school-subjects","title":"School Subjects · K–12 Map","icon":"✎",
+      "description":"A grade-aware map for core academics, arts, computing, languages, health, and study skills. Alignment must be adapted to the learner’s country, board, and grade.",
+      "prerequisites":"Choose a grade band and curriculum jurisdiction before creating standards-aligned lesson sequences.",
+      "sequence":["Find the learner’s current level", "Repair prerequisite gaps", "Learn one concept with concrete examples", "Practice with feedback and spaced review", "Apply the idea in a richer problem or project"],
+      "sources":[{"title":"School learning · GeeksforGeeks Academy","url":"https://www.geeksforgeeks.org/gfg-academy/geeksforgeeks-school/"}],
+      "topics":[
+        {"slug":"math-foundations","title":"Math Foundations","status":"ready","coursePath":"courses/math-foundations/index.html","description":"A grade-agnostic start through number sense, fractions, ratios, algebra, geometry, and data reasoning."},
+        {"slug":"arithmetic","title":"Arithmetic and number sense","status":"mapped"}, {"slug":"pre-algebra","title":"Pre-algebra","status":"mapped"},
+        {"slug":"algebra","title":"Algebra","status":"mapped"}, {"slug":"geometry","title":"Geometry","status":"mapped"},
+        {"slug":"school-statistics","title":"Statistics and probability","status":"mapped"}, {"slug":"physics","title":"Physics","status":"mapped"},
+        {"slug":"chemistry","title":"Chemistry","status":"mapped"}, {"slug":"biology","title":"Biology","status":"mapped"},
+        {"slug":"earth-space-science","title":"Earth and space science","status":"mapped"}, {"slug":"reading","title":"Reading and comprehension","status":"mapped"},
+        {"slug":"writing","title":"Writing and composition","status":"mapped"}, {"slug":"grammar","title":"Grammar and language conventions","status":"mapped"},
+        {"slug":"history","title":"History","status":"mapped"}, {"slug":"geography","title":"Geography","status":"mapped"},
+        {"slug":"civics","title":"Civics and government","status":"mapped"}, {"slug":"school-economics","title":"Economics","status":"mapped"},
+        {"slug":"world-languages","title":"World languages","status":"mapped"}, {"slug":"arts-health-computing","title":"Arts, health, physical education, and computing","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"software-tools","title":"Software & Tools","icon":"▣",
+      "description":"Learn the everyday tools used to build, analyze, communicate, design, and operate digital work.",
+      "prerequisites":"Most tools are taught through a concrete task. Vendor-specific instructions must be dated and linked to current documentation.",
+      "sequence":["Pick the task and tool category", "Learn the workspace and safe defaults", "Practice a useful workflow", "Connect the tool to files, people, and systems", "Know limits, privacy, licensing, and alternatives"],
+      "sources":[{"title":"Software and tools A–Z · GeeksforGeeks","url":"https://www.geeksforgeeks.org/websites-apps/software-and-tools-a-to-z-list/"},{"title":"MongoDB Certifications · GeeksforGeeks Courses","url":"https://www.geeksforgeeks.org/courses/category/mongodb"},{"title":"MongoDB documentation","url":"https://www.mongodb.com/docs/"},{"title":"MongoDB certification program","url":"https://learn.mongodb.com/pages/certification-program"}],
+      "topics":[
+        {"slug":"git-tool","title":"Git","status":"ready","coursePath":"git/index.html"}, {"slug":"docker-tool","title":"Docker","status":"ready","coursePath":"docker/index.html"},
+        {"slug":"terminal","title":"Terminal and shell","status":"mapped"}, {"slug":"code-editors","title":"Code editors and IDEs","status":"mapped"},
+        {"slug":"browser-devtools","title":"Browser developer tools","status":"mapped"}, {"slug":"spreadsheets","title":"Spreadsheets","status":"mapped"},
+        {"slug":"documents-slides","title":"Documents and slide tools","status":"mapped"}, {"slug":"database-tools","title":"Database clients and query tools","status":"mapped"},
+        {"slug":"api-clients","title":"API clients","status":"mapped"}, {"slug":"notebooks","title":"Computational notebooks","status":"mapped"},
+        {"slug":"design-prototyping","title":"Design and prototyping tools","status":"mapped"}, {"slug":"diagramming","title":"Diagramming tools","status":"mapped"},
+        {"slug":"package-managers","title":"Package managers","status":"mapped"}, {"slug":"cloud-consoles","title":"Cloud consoles and CLIs","status":"mapped"},
+        {"slug":"password-security-tools","title":"Password and security tools","status":"mapped"}, {"slug":"ai-assistants","title":"AI assistants and responsible use","status":"mapped"},
+        {"slug":"mongodb","title":"MongoDB and document databases","status":"mapped"}, {"slug":"mongodb-certification","title":"MongoDB certification preparation","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"mathematics-statistics","title":"Mathematics & Statistics","icon":"∑",
+      "description":"A progression from quantitative foundations to proof, modeling, and advanced applications.",
+      "prerequisites":"Each brief names expected algebra and notation. Revisit school math when a later topic depends on it.",
+      "sequence":["Number and symbolic fluency", "Functions, graphs, and proof", "Core structures and methods", "Model applications and choose methods", "Check assumptions, units, and numerical limits"],
+      "sources":[{"title":"Khan Academy course catalog","url":"https://www.khanacademy.org/"},{"title":"Aptitude questions and answers · GeeksforGeeks","url":"https://www.geeksforgeeks.org/aptitude/aptitude-questions-and-answers/"},{"title":"Puzzles · GeeksforGeeks","url":"https://www.geeksforgeeks.org/aptitude/puzzles/"}],
+      "topics":[
+        {"slug":"math-foundations","title":"Math Foundations","status":"ready","coursePath":"courses/math-foundations/index.html"}, {"slug":"algebra-functions","title":"Algebra and functions","status":"mapped"},
+        {"slug":"geometry-trigonometry","title":"Geometry and trigonometry","status":"mapped"}, {"slug":"calculus","title":"Calculus","status":"mapped"},
+        {"slug":"linear-algebra","title":"Linear algebra","status":"mapped"}, {"slug":"discrete-math","title":"Discrete mathematics","status":"mapped"},
+        {"slug":"probability","title":"Probability","status":"mapped"}, {"slug":"statistics","title":"Statistics","status":"mapped"},
+        {"slug":"differential-equations","title":"Differential equations","status":"mapped"}, {"slug":"optimization","title":"Optimization","status":"mapped"},
+        {"slug":"numerical-methods","title":"Numerical methods","status":"mapped"}, {"slug":"mathematical-proofs","title":"Proof and mathematical reasoning","status":"mapped"},
+        {"slug":"aptitude","title":"Aptitude: quantitative and logical reasoning","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"natural-sciences","title":"Natural Sciences","icon":"⚗",
+      "description":"Science paths emphasize evidence, measurement, models, uncertainty, and the connection between explanation and experiment.",
+      "prerequisites":"Lab safety, grade level, equipment, and local course standards must be specified for hands-on activities.",
+      "sequence":["Observe and ask a testable question", "Build a model and identify assumptions", "Measure safely and record evidence", "Reason about uncertainty and competing explanations", "Communicate findings and limits"],
+      "sources":[{"title":"Khan Academy subjects and courses","url":"https://www.khanacademy.org/"}],
+      "topics":[
+        {"slug":"physics","title":"Physics","status":"mapped"}, {"slug":"chemistry","title":"Chemistry","status":"mapped"},
+        {"slug":"biology","title":"Biology","status":"mapped"}, {"slug":"earth-science","title":"Earth science","status":"mapped"},
+        {"slug":"astronomy","title":"Astronomy","status":"mapped"}, {"slug":"environmental-science","title":"Environmental science","status":"mapped"},
+        {"slug":"climate-science","title":"Climate science","status":"mapped"}, {"slug":"genetics","title":"Genetics and evolution","status":"mapped"},
+        {"slug":"scientific-method","title":"Scientific method and lab skills","status":"mapped"}, {"slug":"anatomy-health","title":"Anatomy and health science","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"humanities-civics","title":"Humanities, History & Civics","icon":"⌂",
+      "description":"Read, interpret, communicate, and reason about people, institutions, art, ideas, and historical evidence.",
+      "prerequisites":"State the region, language, time period, and interpretive frame for each course; distinguish evidence from argument.",
+      "sequence":["Build context and vocabulary", "Read primary and secondary sources", "Compare perspectives and evidence", "Make a supported interpretation", "Communicate clearly and revise in response to evidence"],
+      "sources":[{"title":"School learning catalog · GeeksforGeeks Academy","url":"https://www.geeksforgeeks.org/gfg-academy/geeksforgeeks-school/"}],
+      "topics":[
+        {"slug":"literature","title":"Literature and reading","status":"mapped"}, {"slug":"rhetoric-writing","title":"Writing and rhetoric","status":"mapped"},
+        {"slug":"world-history","title":"World history","status":"mapped"}, {"slug":"us-history","title":"United States history","status":"mapped"},
+        {"slug":"geography","title":"Human geography","status":"mapped"}, {"slug":"civics-government","title":"Civics and government","status":"mapped"},
+        {"slug":"philosophy","title":"Philosophy and ethics","status":"mapped"}, {"slug":"religion-cultures","title":"Religion and cultures","status":"mapped"},
+        {"slug":"art-history","title":"Art history and visual culture","status":"mapped"}, {"slug":"music","title":"Music and listening","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"social-sciences","title":"Social Sciences","icon":"◌",
+      "description":"Study how individuals, groups, economies, institutions, and societies behave using evidence and explicit methods.",
+      "prerequisites":"Methods and claims depend on discipline; teach ethical research, sampling, uncertainty, and context.",
+      "sequence":["Define a question and unit of analysis", "Choose a method and evidence source", "Account for bias, uncertainty, and context", "Compare explanations", "Present conclusions with limitations"],
+      "sources":[{"title":"Kaplan exam and academic preparation","url":"https://www.kaptest.com/"}],
+      "topics":[
+        {"slug":"economics","title":"Economics","status":"mapped"}, {"slug":"psychology","title":"Psychology","status":"mapped"},
+        {"slug":"sociology","title":"Sociology","status":"mapped"}, {"slug":"anthropology","title":"Anthropology","status":"mapped"},
+        {"slug":"political-science","title":"Political science","status":"mapped"}, {"slug":"education-studies","title":"Education studies","status":"mapped"},
+        {"slug":"media-literacy","title":"Media literacy","status":"mapped"}, {"slug":"research-methods","title":"Research methods and data literacy","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"business-career","title":"Business, Career & Professional Skills","icon":"↗",
+      "description":"Practical foundations for organizations, project work, communication, financial decisions, and career transitions.",
+      "prerequisites":"Use jurisdiction-specific sources for employment, tax, accounting, and legal details; this atlas teaches concepts, not regulated advice.",
+      "sequence":["Clarify the goal, audience, and constraints", "Learn the core vocabulary and model", "Practice with a realistic case", "Compare costs, risks, and alternatives", "Reflect, communicate, and plan next steps"],
+      "sources":[{"title":"Kaplan exam preparation and guided study plans","url":"https://www.kaptest.com/"},{"title":"Interview Corner · GeeksforGeeks","url":"https://www.geeksforgeeks.org/interview-prep/interview-corner/"}],
+      "topics":[
+        {"slug":"accounting","title":"Accounting fundamentals","status":"mapped"}, {"slug":"personal-finance","title":"Personal finance","status":"mapped"},
+        {"slug":"marketing","title":"Marketing","status":"mapped"}, {"slug":"management","title":"Management and leadership","status":"mapped"},
+        {"slug":"entrepreneurship","title":"Entrepreneurship","status":"mapped"}, {"slug":"project-management","title":"Project management","status":"mapped"},
+        {"slug":"communication","title":"Communication and collaboration","status":"mapped"}, {"slug":"technical-writing","title":"Technical writing","status":"mapped"},
+        {"slug":"career-planning","title":"Career planning","status":"mapped"}, {"slug":"interviewing","title":"Interviewing and job search","status":"mapped"},
+        {"slug":"interview-corner","title":"Interview Corner: technical and behavioral practice","status":"mapped"}
+      ]
+    },
+    {
+      "slug":"life-health-skills","title":"Life, Health & Study Skills","icon":"♡",
+      "description":"Build practical knowledge for learning, well-being, digital life, and everyday decisions. Safety-critical skills link to qualified providers.",
+      "prerequisites":"Health, emergency, and legal information is location-specific and must point to qualified, current sources.",
+      "sequence":["Name the practical decision", "Separate reliable evidence from assumption", "Practice a low-risk scenario", "Recognize when specialist help is needed", "Review and apply the skill safely"],
+      "sources":[{"title":"Khan Academy learner and educator resources","url":"https://www.khanacademy.org/"}],
+      "topics":[
+        {"slug":"study-skills","title":"Study skills and metacognition","status":"mapped"}, {"slug":"learning-how-to-learn","title":"Learning how to learn","status":"mapped"},
+        {"slug":"health-literacy","title":"Health literacy","status":"mapped"}, {"slug":"nutrition","title":"Nutrition","status":"mapped"},
+        {"slug":"physical-fitness","title":"Physical fitness","status":"mapped"}, {"slug":"digital-safety","title":"Digital safety and privacy","status":"mapped"},
+        {"slug":"cooking","title":"Cooking and food safety","status":"mapped"}, {"slug":"first-aid","title":"First aid awareness","status":"mapped"},
+        {"slug":"time-planning","title":"Time planning and organization","status":"mapped"}, {"slug":"critical-thinking","title":"Critical thinking and decision-making","status":"mapped"}
+      ]
+    }
+  ],
+  "paths": [
+    {"title":"Become a confident programmer","description":"Start with Python, practice algorithms, learn Git, then build a web project.","steps":["courses/python/index.html","courses/dsa/index.html","git/index.html","courses/web-foundations/index.html"]},
+    {"title":"Build and ship a web service","description":"Learn the web request path, programming, SQL, Git, containers, and operations.","steps":["courses/web-foundations/index.html","courses/javascript/index.html","courses/sql-databases/index.html","git/index.html","docker/index.html","courses/linux-devops/index.html"]},
+    {"title":"Explore data and AI","description":"Join Python, data handling, statistics, model evaluation, and responsible deployment.","steps":["courses/python/index.html","courses/sql-databases/index.html","courses/math-foundations/index.html","courses/data-science-ml/index.html"]},
+    {"title":"Strengthen school math foundations","description":"Use a flexible starting point, then choose a grade- and curriculum-aligned path.","steps":["courses/math-foundations/index.html","topics/school-subjects/algebra/index.html","topics/school-subjects/geometry/index.html","topics/school-subjects/school-statistics/index.html"]},
+    {"title":"Prepare for GATE CS/IT","description":"Start with the current official GATE 2027 portal, verify the syllabus and dates, then build a measured subject-and-practice plan.","steps":["topics/gate-cs-it/gate-study-system/index.html","topics/gate-cs-it/engineering-mathematics/index.html","topics/gate-cs-it/programming-data-structures/index.html","topics/gate-cs-it/general-aptitude/index.html"]},
+    {"title":"Prepare for software interviews","description":"Connect structured DSA practice, problem-solving, technical interviews, and communication into one route.","steps":["courses/dsa/index.html","topics/data-structures-algorithms/gfg-160/index.html","topics/data-structures-algorithms/interview-practice/index.html","topics/business-career/interview-corner/index.html"]},
+    {"title":"Explore MongoDB certification","description":"Learn document-database foundations, work through the official MongoDB learning paths, and check current certification requirements.","steps":["topics/software-tools/mongodb/index.html","topics/software-tools/database-tools/index.html","topics/software-tools/mongodb-certification/index.html"]}
+  ],
+  "courses": [
+    {"id":"docker-complete","path":"docker/index.html","lessonCount":48},
+    {"id":"git-field-guide","path":"git/index.html","lessonCount":15},
+    {"id":"python-foundations","path":"courses/python/index.html","lessonCount":9},
+    {"id":"javascript-web","path":"courses/javascript/index.html","lessonCount":9},
+    {"id":"dsa-foundations","path":"courses/dsa/index.html","lessonCount":9},
+    {"id":"web-foundations","path":"courses/web-foundations/index.html","lessonCount":9},
+    {"id":"data-science-ml","path":"courses/data-science-ml/index.html","lessonCount":9},
+    {"id":"linux-devops","path":"courses/linux-devops/index.html","lessonCount":13},
+    {"id":"sql-databases","path":"courses/sql-databases/index.html","lessonCount":9},
+    {"id":"math-foundations","path":"courses/math-foundations/index.html","lessonCount":9}
+  ]
+}
